@@ -311,16 +311,4 @@ logging.basicConfig(level=logging.DEBUG)
 - [ ] Collaboration features
 - [ ] Advanced analytics
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- **Google Gemini AI** for powerful language models
-- **Streamlit** for the amazing web framework
-- **FAISS** for efficient vector search
-- **Sentence Transformers** for embedding models
-- **Plotly** for interactive visualizations
-
 ---
